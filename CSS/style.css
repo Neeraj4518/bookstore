@@ -59,7 +59,7 @@ section{
 }
 
 .heading span{
-    font-size: 3rem;
+    font-size: 2rem;
     padding: .5rem 2rem;
     color:var(--black);
     background: #fff;
@@ -176,9 +176,6 @@ section{
     z-index: 1000;
     
 }
-
-
-
 
 .bottom-navbar{
     text-align: center;
@@ -333,7 +330,7 @@ section{
 
 .home .row .content p{
     color: var(--light-color);
-    font-size: 1.4rem;
+    font-size: 1.8rem;
     line-height: 2;
     padding:1rem 0;
 }
@@ -466,9 +463,9 @@ section{
 }
 
 .newsletter {
-    background: url(../image/subscribeimage1.jpg) no-repeat;
+    background: url(../image/address7.jpg) no-repeat;
     background-size: cover;
-    background-position: center;
+    background-position:center;
     background-attachment: fixed;
 }
 
@@ -546,6 +543,7 @@ section{
     font-size: 1.5rem;
     color: var(--green);
 }
+
 .deal{
     background:#f3f3f3 ;
     display: flex;
@@ -573,9 +571,15 @@ section{
 }
 .deal .content p{
    color: var(--light-color);
-   font-size: 1.4rem;
+   font-size: 3rem;
    line-height: 2;
 }
+
+.reviews .reviews-slider .box {
+    padding: 2rem;
+}
+
+
 .reviews .reviews-slider .box:hover {
     border: var(--border-hover); 
 }
@@ -608,6 +612,7 @@ section{
 .blogs .blogs-slider .box {
     margin: 2rem 0;
     width: 30rem;
+    min-height: 50rem;
     border: var(--border);
     transition: all 0.3s ease;
 }
@@ -703,8 +708,15 @@ section{
     padding: 0 1rem;
     padding-top: 2.5rem;
     font-size: 2rem;
-    color: var(--light-color);
+    color: #555;
 } 
+
+.credit .separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+
 .footer .credit span{
     color: var(--green);
 }
@@ -809,5 +821,9 @@ section{
 html{
     font-size: 50%;
 }
-
+}
+@media (min-width: 768px) {
+    .arrivals .arrivals-slider {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
